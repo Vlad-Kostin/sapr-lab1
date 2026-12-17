@@ -31,4 +31,10 @@ python distributor.py --table
 - [История ветвления и слияний](docs/git_graph.png)
 - [Журнал коммитов](docs/git_log.png)
 
-Исходные коды, назначения выводов, отчёты компиляции и файл прошивки Quartus II находятся в каталоге `altera/`.
+### Реальные снимки ModelSim
+
+- [Функциональное моделирование, 0–90 нс](docs/modelsim_functional_raw.png)
+- [Post-fit моделирование с SDF, 0–180 нс](docs/modelsim_timing_raw.png)
+- [Увеличенный переход после изменения D на 20 нс](docs/modelsim_timing_zoom_raw.png)
+
+Исходные коды, назначения выводов, отчёты компиляции и файл прошивки Quartus II находятся в каталоге `altera/`. Post-fit netlist и SDF-файл для временного моделирования находятся в `altera/simulation/`.
