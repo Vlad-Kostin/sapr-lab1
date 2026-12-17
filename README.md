@@ -31,6 +31,17 @@ python distributor.py --table
 - [История ветвления и слияний](docs/git_graph.png)
 - [Журнал коммитов](docs/git_log.png)
 
+### Реальные снимки Quartus II и TimeQuest
+
+- [Структурная схема проекта в RTL Viewer](docs/rtl_viewer.png)
+- [Свойства входного контакта C в Fitter / Input Pins](docs/input_c.png)
+- [Пользовательские выводы проекта, фрагмент Pin-Out File](docs/pin_out.png)
+- [Входные контакты в Fitter / Input Pins](docs/input_pins.png)
+- [Выходные контакты в Fitter / Output Pins](docs/output_pins.png)
+- [Использование банков ввода-вывода](docs/io_bank_usage.png)
+- [Минимальный путь распространения сигнала в TimeQuest](docs/timing_min.png)
+- [Максимальный путь распространения сигнала в TimeQuest](docs/timing_max.png)
+
 ### Реальные снимки ModelSim
 
 - [Функциональное моделирование, 0–90 нс](docs/modelsim_functional_raw.png)
