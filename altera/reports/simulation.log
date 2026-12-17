@@ -1,0 +1,22 @@
+Reading C:/altera/13.0/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 10.1d
+
+# vsim -do {run -all; quit -f} -c tb_variant9 
+# Loading work.tb_variant9
+# Loading work.variant9
+# Loading work.shift_left2
+# Loading work.rspsignals
+# run -all 
+# OK: D=000000001 -> Q=000000100 -> Y=1
+# OK: D=000000100 -> Q=000010000 -> Y=3
+# OK: D=000010000 -> Q=001000000 -> Y=3
+# OK: D=001000000 -> Q=100000000 -> Y=2
+# OK: D=100000000 -> Q=000000010 -> Y=2
+# OK: D=000000010 -> Q=000001000 -> Y=1
+# OK: D=000001000 -> Q=000100000 -> Y=1
+# OK: D=000100000 -> Q=010000000 -> Y=1
+# OK: D=010000000 -> Q=000000001 -> Y=2
+# TEST PASSED: all 9 states match variant 9.
+# ** Note: $finish    : tb_variant9.v(61)
+#    Time: 90 ns  Iteration: 0  Instance: /tb_variant9
